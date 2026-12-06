@@ -1,0 +1,22 @@
+<Window x:Class="Mimo.App.Desktop.DesktopSettingsWindow"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ Title="Tùy chỉnh MIMO" Width="430" Height="480" ResizeMode="NoResize"
+ WindowStartupLocation="CenterScreen" Background="#F4F5EE" Foreground="#29372C" FontFamily="Segoe UI">
+ <StackPanel Margin="26">
+  <TextBlock Text="MIMO ở đúng chỗ bạn muốn" FontSize="23" FontWeight="SemiBold" TextWrapping="Wrap"/>
+  <TextBlock Text="Kích thước mascot" Margin="0,22,0,6"/>
+  <Slider x:Name="SizeSlider" Minimum="96" Maximum="256" TickFrequency="8" IsSnapToTickEnabled="True" AutomationProperties.Name="Kích thước mascot"/>
+  <TextBlock Text="{Binding ElementName=SizeSlider, Path=Value, StringFormat={}{0:0} DIP}" HorizontalAlignment="Right"/>
+  <CheckBox x:Name="TopmostCheck" Content="Luôn nổi trên các cửa sổ khác" Margin="0,14,0,0"/>
+  <CheckBox x:Name="MotionCheck" Content="Giảm chuyển động" Margin="0,12,0,0"/>
+  <TextBlock Text="Phím tắt mở / đóng bảng MIMO" Margin="0,22,0,7"/>
+  <TextBox x:Name="ShortcutBox" Padding="8" AutomationProperties.Name="Phím tắt MIMO"/>
+  <TextBlock Text="Ctrl, Alt hoặc Shift + một chữ A–Z. Ví dụ: Ctrl+Alt+M" TextWrapping="Wrap" Foreground="#64725F" Margin="0,7,0,0"/>
+  <TextBlock x:Name="ErrorText" Foreground="#A54F35" TextWrapping="Wrap" Margin="0,10,0,0"/>
+  <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,12,0,0">
+   <Button Content="Hủy" Padding="16,8" Margin="0,0,10,0" IsCancel="True"/>
+   <Button Content="Áp dụng" Padding="16,8" IsDefault="True" Click="ApplyClicked" Background="#2E4938" Foreground="White"/>
+  </StackPanel>
+ </StackPanel>
+</Window>

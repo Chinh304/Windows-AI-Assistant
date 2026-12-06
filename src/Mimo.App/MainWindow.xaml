@@ -2,8 +2,8 @@
  xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
  xmlns:avatar="clr-namespace:Mimo.App.Avatar"
- Title="MIMO — Development Studio" Width="1120" Height="790" MinWidth="940" MinHeight="680"
- Background="#F4F5EE" FontFamily="Segoe UI" Foreground="#29372C" WindowStartupLocation="CenterScreen">
+ Title="MIMO — Bảng điều khiển" Width="1080" Height="790" MinWidth="940" MinHeight="680"
+ Background="#F4F5EE" FontFamily="Segoe UI" Foreground="#29372C" WindowStartupLocation="Manual">
  <Window.Resources>
   <Style TargetType="Button">
    <Setter Property="Padding" Value="18,10"/><Setter Property="Margin" Value="0,12,0,8"/>
@@ -24,14 +24,19 @@
    <ComboBox ItemsSource="{Binding Expressions}" DisplayMemberPath="DisplayName" SelectedItem="{Binding SelectedExpression}"/>
    <CheckBox Content="Giảm chuyển động" IsChecked="{Binding ReducedMotion}"/>
    <Border Background="#E6ECDE" CornerRadius="16" Padding="16" Margin="0,24,0,0">
-    <TextBlock TextWrapping="Wrap" FontSize="13" Text="FOUNDATION · Bản khung phát triển.&#10;&#10;32 pose vector phác thảo, mô phỏng định tuyến và ghi chú local.&#10;&#10;Chưa kết nối AI, chưa có báo thức hoặc mascot nổi."/>
+    <TextBlock TextWrapping="Wrap" FontSize="13" Text="DESKTOP · Bản phát triển.&#10;&#10;Mascot nổi, tùy chỉnh, 32 biểu cảm và ghi chú local.&#10;&#10;Đóng bảng này để MIMO tiếp tục ở tray. Chưa kết nối AI hoặc báo thức."/>
    </Border>
   </StackPanel>
   <Grid Grid.Column="2">
    <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
    <StackPanel Margin="0,0,0,20">
-    <TextBlock Text="Không gian phát triển" FontSize="28" FontWeight="SemiBold"/>
+    <TextBlock Text="MIMO bên cạnh bạn" FontSize="28" FontWeight="SemiBold"/>
     <TextBlock Text="Local xử lý việc cá nhân · API hỗ trợ phân tích sâu" Foreground="#64725F" Margin="0,5,0,0"/>
+    <StackPanel Orientation="Horizontal">
+     <Button Content="Tùy chỉnh MIMO" Click="CustomizeClicked" Margin="0,10,12,0"/>
+     <Button Content="Ẩn bảng (Esc)" Click="HideClicked" Margin="0,10,0,0"/>
+     <Button Content="Thoát MIMO" Click="ExitClicked" Margin="12,10,0,0"/>
+    </StackPanel>
    </StackPanel>
    <TabControl Grid.Row="1" Background="White" BorderBrush="#D6DECF" Padding="18">
     <TabItem Header="Điều phối hybrid">
@@ -64,7 +69,7 @@
     </TabItem>
     <TabItem Header="Lộ trình"><ScrollViewer VerticalScrollBarVisibility="Auto"><StackPanel Margin="8">
      <TextBlock Text="Xây từng khả năng, kiểm chứng từng bước." FontSize="21" FontWeight="SemiBold" TextWrapping="Wrap"/>
-     <TextBlock Text="01 · Mascot nổi, tray, DPI và vị trí&#10;&#10;02 · Ghi nhớ cá nhân, ghi chú, tìm kiếm&#10;&#10;03 · Lời nhắc, báo thức, tập trung và recovery&#10;&#10;04 · Ollama local và bộ phân loại ý định&#10;&#10;05 · Gemini API và chính sách chuyển tiếp&#10;&#10;06 · Tool calling, kiểm thử, đóng gói&#10;&#10;Sau MVP · Voice và fine-tuning có dữ liệu" FontSize="16" TextWrapping="Wrap" Margin="0,24,0,0"/>
+     <TextBlock Text="F1 đã có · Mascot nổi, tray, phím tắt, vị trí và 32 biểu cảm&#10;&#10;F2 tiếp theo · Ghi chú đầy đủ và bộ nhớ cá nhân&#10;&#10;F3 · Lời nhắc một lần, tập trung và recovery&#10;&#10;F4–F5 · Chat Ollama local, Gemini API và định tuyến thật&#10;&#10;F6 · Tool calling qua hội thoại&#10;&#10;F7–F8 · Phong cách, thích nghi và phát hành V1&#10;&#10;Sau V1 · Voice; ML/fine-tuning chỉ thử nghiệm khi có dữ liệu" FontSize="16" TextWrapping="Wrap" Margin="0,24,0,0"/>
     </StackPanel></ScrollViewer></TabItem>
    </TabControl>
    <TextBlock Grid.Row="2" Text="{Binding Status}" Foreground="#64725F" Margin="0,14,0,0" TextWrapping="Wrap"/>

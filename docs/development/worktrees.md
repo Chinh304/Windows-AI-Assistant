@@ -5,10 +5,10 @@ Remote origin: https://github.com/Chinh304/Windows-AI-Assistant.git. Main là b�
 ## Tạo task mới
 
 ```powershell
-./scripts/new-worktree.ps1 -Name mimo-desktop-avatar
+./scripts/new-worktree.ps1 -Name mimo-notes-memory
 ```
 
-Script tạo branch codex/mimo-desktop-avatar từ main trong .worktrees/mimo-desktop-avatar của repository chính, dù được gọi từ worktree khác. Không xóa hoặc dùng lại đường dẫn đã có.
+Script tạo branch codex/mimo-notes-memory từ main trong .worktrees/mimo-notes-memory của repository chính, dù được gọi từ worktree khác. Không xóa hoặc dùng lại đường dẫn đã có.
 
 ## Làm việc và tích hợp
 
@@ -22,6 +22,6 @@ Không stage dữ liệu riêng hoặc video Data/. Không tự nâng quyền, �
 
 ## Worktree lịch sử
 
-Kế hoạch tổng và backlog hiện hành ở [roadmap v3](../planning/roadmap.md). F1 tiếp theo dùng codex/mimo-desktop-avatar; không tái dùng các nhánh tài liệu đã merge để viết tính năng mới.
+Kế hoạch tổng và backlog hiện hành ở [roadmap v3](../planning/roadmap.md). F1 dùng codex/mimo-desktop-avatar; F2 tiếp theo dùng codex/mimo-notes-memory. Không tái dùng nhánh đã merge để viết tính năng mới.
 
 Liên kết feat/windows-app đã được repair về .worktrees/feat-windows-app khi thiết lập foundation. Giữ nguyên branch/starter cũ để tham khảo; không trộn mã WindowsApp cũ vào solution MIMO. git worktree list để xem đường dẫn hiện tại.

@@ -8,6 +8,7 @@
 - [Setup](development/setup.md) — build, chạy và vị trí dữ liệu.
 - [Worktree/GitHub](development/worktrees.md) — nhánh, commit, merge và push.
 - [Kiểm thử](development/testing.md) — các kiểm tra đã có và còn cần thêm.
+- [Desktop/avatar F1](development/desktop-avatar.md) — cách dùng, thiết kế native và biên bản kiểm chứng.
 
 ## Kiến trúc và thiết kế
 

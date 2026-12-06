@@ -1,5 +1,5 @@
 # MIMO — Kế hoạch tổng thể v3
-Ngày: 06/12/2026 · Trạng thái: kế hoạch triển khai · Thay thế roadmap hybrid v2.
+Ngày cập nhật: 07/12/2026 · Trạng thái: F1 đã triển khai, F2 tiếp theo · Thay thế roadmap hybrid v2.
 
 Tài liệu này hệ thống toàn bộ yêu cầu đã trao đổi. [Backlog](backlog.md) là bảng công việc, [ma trận yêu cầu](requirements.md) dùng để đối chiếu phạm vi. Các thông số và thời lượng chưa đo được ghi là mục tiêu hoặc giả thuyết, không phải khả năng đã đạt.
 
@@ -20,25 +20,25 @@ MIMO giữ cá tính nền thân thiện, rõ ràng, ấm áp và dí dỏm vừ
 
 ## 2. Hiện trạng thực tế
 
-Đối chiếu tại commit nền c1793c7 trước đợt tổng hợp tài liệu này.
+Đối chiếu sau F1 Desktop/Avatar; [biên bản F1](../development/desktop-avatar.md) ghi phạm vi kiểm chứng và giới hạn.
 
 | Hạng mục | Đã có | Giới hạn |
 |---|---|---|
 | Workspace/GitHub | main, worktree, CI, scripts, solution .NET 10 | Chưa là ứng dụng hoàn chỉnh |
 | Thiết kế MIMO | Concept được chọn và 32 biểu cảm tham khảo | Bảng PNG không phải rig/sprite sheet sản xuất |
-| UI chạy được | WPF Development Studio, vector phác thảo, blink, giảm chuyển động | Chưa có mascot nổi, tray/hotkey, pose cần chuẩn hóa |
+| UI chạy được | Mascot nổi, tray/hotkey, lưu cấu hình, 32 pose riêng, blink/easing và giảm chuyển động; bảng điều khiển WPF | Bảng còn là bản phát triển, chưa có chat thật |
 | Điều phối | HybridRouter và tests về cache/quyền/provider availability | Loại yêu cầu và availability còn do demo cung cấp; chưa có classifier/model |
 | Ghi chú | Tạo/xem SQLite, dữ liệu còn khi mở lại | Chưa sửa/xóa/tìm kiếm hoặc đồng bộ |
-| Chất lượng nền | 27 tests đã pass; build/publish local đã kiểm tra | Chưa kiểm chứng DPI, máy sạch, phiên dài và các tính năng chưa viết |
+| Chất lượng nền | 59 tests: policy/persistence, render, native region/resize/hotkey và IPC; build/publish local | Mixed-DPI/hot-plug vật lý, máy sạch, phiên dài và các tính năng chưa viết chưa được nghiệm thu |
 | AI/voice/tự học | Interface và đặc tả | Chưa có chat thật, model adapter, bộ nhớ thích nghi, scheduler hay voice |
 
-Tài liệu hiện có không đồng nghĩa tính năng đã chạy. Chỉ có ghi chú, policy routing, catalog và UI foundation có triển khai tương ứng.
+Tài liệu hiện có không đồng nghĩa tính năng đã chạy. Ghi chú, policy routing và desktop/avatar F1 có triển khai tương ứng; AI/voice/tự học vẫn là các đợt sau.
 
 ## 3. Phạm vi phát hành
 
 | Bản | Kết quả | Nội dung |
 |---|---|---|
-| Foundation hiện tại | Nền phát triển | Studio, policy, notes cơ bản, tests và tài liệu |
+| Foundation + F1 hiện tại | Nền phát triển và desktop | Mascot, tray/hotkey, 32 pose, studio, policy, notes cơ bản, tests và tài liệu |
 | V1 — MVP văn bản | MIMO dùng được hằng ngày | Mascot, 32 pose chuẩn, chat local/API, notes, bộ nhớ/phong cách, ưu tiên/lưu trữ, nhắc một lần, focus, tools, đóng gói |
 | V2 — Giọng nói tinh tế | Nói/nghe và chú ý cách nói | Push-to-talk, STT/TTS tiếng Việt, hủy phát, baseline giọng theo phiên, nhận tăng/giảm nhấn mạnh, phản hồi có nhịp |
 | Thử nghiệm sau V2 | Cải thiện khi có dữ liệu chứng minh | ML nhỏ cho gợi ý/ranking, fine-tune LoRA, semantic retrieval/graph nếu cần, lịch lặp nâng cao, wake/service |
@@ -398,6 +398,6 @@ Xem [hướng dẫn model](../mimo-ai-model-guide.md).
 
 Repo: [Windows-AI-Assistant](https://github.com/Chinh304/Windows-AI-Assistant). Mỗi đợt trong worktree/branch codex riêng; main chỉ nhận bản verify pass. Không force-push hoặc gộp dữ liệu riêng vào commit. Giữ worktree cũ nếu còn cần, dọn có kiểm tra khi thật sự không dùng.
 
-Đợt hiện tại chỉ tổng hợp tài liệu, không bật model, không thu giọng hoặc tự xóa ký ức. Bước tiếp theo là F1 Desktop/Avatar trong codex/mimo-desktop-avatar; DoD là mascot gọi/ẩn/kéo được, không chiếm focus, có tray/hotkey, vị trí/DPI đúng và 32 pose chuẩn hóa.
+F1 Desktop/Avatar đã triển khai trong codex/mimo-desktop-avatar; code và kiểm chứng cụ thể ở biên bản F1. Bước tiếp theo là F2 Notes/Memory trong nhánh mới codex/mimo-notes-memory: notes CRUD/search và bộ nhớ có nguồn, sửa/quên được. Không bật model, thu giọng hoặc tự train trong F1/F2.
 
 Không đợi hoàn thiện training mới làm app; triển khai theo các mốc dùng được và đo phản hồi thực.

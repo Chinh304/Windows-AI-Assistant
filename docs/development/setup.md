@@ -14,13 +14,15 @@ dotnet restore Mimo.slnx --locked-mode
 
 ## Cấu hình
 
-config/providers.example.json: hai provider disabled; không đặt key trong file. App hiện chỉ validate cấu hình mẫu, không dùng cờ này để gọi mạng. Trong studio, checkbox cloud chỉ tác động mô phỏng routing.
+config/providers.example.json: hai provider disabled; không đặt key trong file. Test kiểm tra cấu hình mẫu; app chưa có adapter mạng. Trong bảng điều khiển, checkbox cloud chỉ tác động mô phỏng routing.
 
 Đợt AI sẽ thêm cấu hình người dùng và key storage; dùng GEMINI_API_KEY cho phát triển. Ollama dự kiến 127.0.0.1:11434, model qwen3.5:2b; chưa cài runtime bằng script này.
 
 ## Dữ liệu phát triển
 
 Mặc định %LOCALAPPDATA%/MimoAssistant/mimo.db. Trước khi chạy, có thể đặt MIMO_DATA_DIR sang thư mục riêng trong phiên PowerShell. Không dùng database người dùng để test migration; tests có thư mục tạm riêng.
+
+F1 lưu thêm desktop.json cùng thư mục. App mặc định mở mascot; Ctrl+Alt+M hoặc nhấp mascot mở bảng, đóng bảng chỉ ẩn về tray. `./scripts/run.ps1 -Panel` mở bảng ngay; mở lại cùng profile chỉ kích hoạt tiến trình đang chạy. Xem [desktop/avatar](desktop-avatar.md) cho cấu hình và phục hồi.
 
 ## Đóng gói
 
