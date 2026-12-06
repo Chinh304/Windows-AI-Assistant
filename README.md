@@ -57,6 +57,7 @@ Mimo.slnx
 
 ## Tài liệu
 
+- [Hướng dẫn giao tiếp và trò chuyện với MIMO](docs/mimo-conversation-guide.md)
 - [Kế hoạch tổng v3](docs/planning/roadmap.md)
 - [Ma trận yêu cầu](docs/planning/requirements.md)
 - [Backlog và Definition of Done](docs/planning/backlog.md)

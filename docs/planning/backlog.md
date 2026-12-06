@@ -12,6 +12,7 @@ Các ID cũ được giữ; một số đợt đã đổi theo phạm vi v3.
 | AVA-00 | F0 | done | Catalog 32 pose và vector sketch/blink/reduced motion trong studio |
 | DOC-01 | F0 | done | CI, setup, tài liệu foundation và workflow Git |
 | DOC-02 | F0 | done | Tổng hợp v3, ma trận yêu cầu, scope và ước lượng thống nhất |
+| DOC-03 | F1 | done | Hướng dẫn người dùng giao tiếp với MIMO; tách thao tác F1 và mẫu hội thoại chưa triển khai, link đúng, đối chiếu UI/roadmap và verify pass; nhánh codex/mimo-conversation-guide |
 | WIN-01 | F1 | done | Mascot trong suốt, kéo/nhấp phân biệt, region ngoài hình không chặn click; kiểm chứng native và giới hạn thiết bị ở biên bản F1 |
 | WIN-02 | F1 | done | Tray, hotkey đổi được/giữ cũ khi trùng, panel mở chủ động, IPC chạy lại; no-activate flags có test |
 | WIN-03 | F1 | done | Lưu vị trí/kích thước; policy DPI/đa màn hình/rút màn hình có test, native resize theo DPI máy hiện tại; chờ matrix phần cứng ở F8 |

@@ -2,6 +2,7 @@
 
 ## Bắt đầu
 
+- [Hướng dẫn giao tiếp với MIMO](mimo-conversation-guide.md) — cách dùng F1 và mẫu trò chuyện cho các đợt AI tiếp theo.
 - [Kế hoạch tổng v3](planning/roadmap.md) — mục tiêu, phân công local/API, giai đoạn và nghiệm thu.
 - [Ma trận 22 yêu cầu](planning/requirements.md) — kiểm tra toàn bộ ý tưởng đã được phân vào công việc.
 - [Backlog](planning/backlog.md) — trạng thái thực và việc tiếp theo.
