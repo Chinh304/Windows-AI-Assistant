@@ -77,6 +77,10 @@ Reminders/occurrences có ID ổn định và delivery state. Ghi DB trước kh
 
 MVP không có background service khi app thoát. Nếu người dùng cần báo thức đánh thức máy, thêm thiết kế Windows Task Scheduler/wake-timer và kiểm thử thiết bị trước khi cam kết.
 
+## Điểm nhấn trong giao tiếp
+
+Văn bản cần giữ CAPS, định dạng, quote và nghĩa phủ định; voice cần nhận cả đoạn nhấn mạnh lẫn đoạn đột nhiên nhẹ hơn so với baseline của người nói trong phiên. Hợp nhất với nội dung trước khi đổi cách trả lời hoặc biểu cảm; không đồng nhất âm lượng với cảm xúc hay độ đúng. Xem [đặc tả](../architecture/conversation-signals.md). SIGNAL-TEXT-01 ở F4; SIGNAL-VOICE-01 phụ thuộc voice sau MVP, thời lượng bổ sung sẽ ước lượng sau prototype.
+
 ## 8. Kiến trúc mở rộng
 
 App → Application → Core; Infrastructure hiện thực interface Application. Tách classifier, policy router, provider, tool executor, storage và notification. Model không trực tiếp chạy shell hoặc quyết định quyền.

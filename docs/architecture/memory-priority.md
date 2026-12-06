@@ -52,6 +52,10 @@ Việc LLM tự đọc hoặc tự nhắc lại ký ức không được tính l
 - Cache vẫn phải qua user/context/version/expiry/verification trước khi dùng; điểm ưu tiên không vượt validator.
 - Yêu cầu xóa/quên phải loại khỏi index, summary và cache dẫn xuất theo provenance; không tự học lại từ lịch sử chưa xử lý.
 
+## Chú ý điểm nhấn giao tiếp
+
+[Điểm nhấn văn bản/giọng nói](conversation-signals.md) được xét ở cấp cụm/câu và ngữ cảnh. Chữ in hoa, dấu hoặc đoạn nói nhẹ đột ngột có thể tăng chú ý tạm thời, nhưng không tự tăng uy tín, ghim ký ức hoặc cấp quyền công cụ. Sự chú ý trong lượt khác với độ ưu tiên lưu giữ lâu dài.
+
 ## Dữ liệu dự kiến
 
 MemoryItems: id, user_id, kind, content, source_ids, context_id, verification_state, validity_state, pinned, priority_tier, last_useful_use_at, superseded_by.

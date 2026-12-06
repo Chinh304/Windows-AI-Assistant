@@ -12,6 +12,7 @@
 
 - [Hybrid](architecture/hybrid.md)
 - [Ưu tiên và vòng đời bộ nhớ](architecture/memory-priority.md)
+- [Điểm nhấn văn bản và giọng nói](architecture/conversation-signals.md)
 - [Quyết định 0001](decisions/0001-hybrid-local-api.md)
 - [Đặc tả ứng dụng](windows-app-spec.md)
 - [Concept MIMO](mimo-expressions-v1/index.html)
