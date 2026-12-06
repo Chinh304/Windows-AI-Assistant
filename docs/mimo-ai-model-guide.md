@@ -1,6 +1,6 @@
 # MIMO — Chọn model AI, tải model và fine-tune
 
-> Kiến trúc hiện hành đã chọn hướng hybrid: dịch vụ local + model local + API có điều kiện. Thứ tự triển khai lấy từ [roadmap hybrid v2](planning/roadmap.md); các lựa chọn API/local bên dưới là hướng dẫn thử nghiệm, không thay thế roadmap.
+> Kiến trúc hiện hành đã chọn hướng hybrid: dịch vụ local + model local + API có điều kiện. Thứ tự triển khai lấy từ [kế hoạch tổng v3](planning/roadmap.md); các lựa chọn API/local bên dưới là hướng dẫn thử nghiệm, không thay thế roadmap.
 
 Ngày kiểm tra: 06/12/2026. Đây là hướng dẫn và đề xuất thử nghiệm; chưa tải model, cài runtime hoặc chạy huấn luyện.
 

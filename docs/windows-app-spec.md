@@ -21,3 +21,5 @@ Chat/model thật, phân loại ngôn ngữ tự nhiên, API key storage, hồ s
 ## Phạm vi và tiêu chí
 
 Xem [roadmap](planning/roadmap.md) và [backlog](planning/backlog.md). Giữ ảnh concept làm tham khảo; vector hiện tại chưa có độ hoàn thiện như hình AI.
+
+Kế hoạch hiện hành v3 bao gồm toàn bộ 22 nhóm yêu cầu trong [ma trận yêu cầu](planning/requirements.md), chia V1 văn bản và V2 giọng nói. Persona/style theo người, tự học bằng bộ nhớ/phản hồi, ưu tiên lưu trữ và điểm nhấn văn bản/prosody là các yêu cầu đã ghi nhận nhưng chưa có runtime.

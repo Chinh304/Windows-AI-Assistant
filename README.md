@@ -52,7 +52,8 @@ Mimo.slnx
 
 ## Tài liệu
 
-- [Kế hoạch hybrid v2](docs/planning/roadmap.md)
+- [Kế hoạch tổng v3](docs/planning/roadmap.md)
+- [Ma trận yêu cầu](docs/planning/requirements.md)
 - [Backlog và Definition of Done](docs/planning/backlog.md)
 - [Kiến trúc hybrid](docs/architecture/hybrid.md)
 - [Setup và lệnh phát triển](docs/development/setup.md)

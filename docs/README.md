@@ -2,7 +2,8 @@
 
 ## Bắt đầu
 
-- [Roadmap hybrid v2](planning/roadmap.md) — mục tiêu, phân công local/API, giai đoạn và nghiệm thu.
+- [Kế hoạch tổng v3](planning/roadmap.md) — mục tiêu, phân công local/API, giai đoạn và nghiệm thu.
+- [Ma trận 22 yêu cầu](planning/requirements.md) — kiểm tra toàn bộ ý tưởng đã được phân vào công việc.
 - [Backlog](planning/backlog.md) — trạng thái thực và việc tiếp theo.
 - [Setup](development/setup.md) — build, chạy và vị trí dữ liệu.
 - [Worktree/GitHub](development/worktrees.md) — nhánh, commit, merge và push.
@@ -11,6 +12,7 @@
 ## Kiến trúc và thiết kế
 
 - [Hybrid](architecture/hybrid.md)
+- [Cá tính, phong cách và tự học](architecture/personality-and-learning.md)
 - [Ưu tiên và vòng đời bộ nhớ](architecture/memory-priority.md)
 - [Điểm nhấn văn bản và giọng nói](architecture/conversation-signals.md)
 - [Quyết định 0001](decisions/0001-hybrid-local-api.md)
@@ -18,4 +20,4 @@
 - [Concept MIMO](mimo-expressions-v1/index.html)
 - [Model và fine-tune](mimo-ai-model-guide.md)
 
-Kế hoạch v1 trong archive chỉ là lịch sử. Không lấy trạng thái hiện tại từ tài liệu cũ.
+Các kế hoạch v1/v2 trong archive chỉ là lịch sử. Không lấy trạng thái hiện tại từ tài liệu cũ.

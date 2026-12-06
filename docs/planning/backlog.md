@@ -1,37 +1,60 @@
-# Backlog MIMO hybrid
+# Backlog MIMO — kế hoạch tổng v3
 
-Trạng thái: `done` = đã có hành vi kiểm chứng; `next` = đợt tiếp theo; `planned` = chưa triển khai.
+Nguồn phạm vi: [kế hoạch tổng](roadmap.md); đối chiếu [yêu cầu](requirements.md).
+done = hành vi/tài liệu đã có và được kiểm chứng; next = đợt kế tiếp; planned = chưa triển khai; experimental = chỉ mở khi vượt gate.
+Các ID cũ được giữ; một số đợt đã đổi theo phạm vi v3.
 
-| ID | Đợt | Trạng thái | Việc và Definition of Done |
+| ID | Đợt | Trạng thái | Đầu ra và Definition of Done |
 |---|---|---|---|
-| SET-01 | F0 | done | Solution .NET 10, references, locked restore, build/test scripts |
-| ROUTE-01 | F0 | done | Policy theo loại yêu cầu, private boundary, provider availability, cache validity |
-| NOTE-01 | F0 | done | Tạo/xem ghi chú SQLite và persistence qua reopen |
-| AVA-00 | F0 | done | Catalog 32 pose, vector sketches, nháy mắt/giảm chuyển động trong studio |
-| DOC-01 | F0 | done | Roadmap, architecture, setup, GitHub CI và quy trình worktree |
-| WIN-01 | F1 | next | Mascot cửa sổ trong suốt, kéo thả; ngoài nhân vật không chặn click |
-| WIN-02 | F1 | next | Tray, hotkey configurable, panel không tự cướp focus |
-| WIN-03 | F1 | next | Lưu vị trí, DPI và màn hình; rút màn hình không mất widget |
-| AVA-02 | F1 | next | Chuẩn hóa 32 pose và easing; lớp activity/mood/blink độc lập |
-| NOTE-02 | F2 | planned | Sửa/tìm/xóa ghi chú có kiểm tra và không mất dữ liệu |
-| MEM-01 | F2 | planned | Memory facts có nguồn, xác nhận và sửa/quên |
-| MEM-02 | F2 | planned | Thống kê thói quen opt-in; chỉ gợi ý, không tự lập lịch |
-| MEM-03 | F2 | planned | Xếp hạng theo sử dụng hữu ích/độ gần đây/phản hồi; ghim, nén, lưu trữ và phục hồi; xem đặc tả memory-priority |
-| REM-01 | F3 | planned | Tạo/xem/snooze/dismiss lời nhắc một lần qua UI |
-| REM-02 | F3 | planned | Scheduler không phụ thuộc AI, notification bền vững và recovery |
-| FOCUS-01 | F3 | planned | Bộ đếm có phục hồi mốc kết thúc |
-| AI-LOCAL-01 | F4 | planned | Ollama adapter thực, streaming/cancel/timeout/context |
-| INTENT-01 | F4 | planned | Classifier có schema; thiếu dữ liệu hỏi lại; benchmark và fallback |
-| CHAT-01 | F4 | planned | Hội thoại nhiều lượt, lưu partial/cancel/error |
-| SIGNAL-TEXT-01 | F4 | planned | Giữ và diễn giải span nhấn mạnh, CAPS, định dạng, quote, phủ định; xem conversation-signals |
-| AI-CLOUD-01 | F5 | planned | Gemini adapter thực, quota/key errors, cloud policy và privacy |
-| CACHE-01 | F5 | planned | Cache persistence, expiry, invalidation và provenance |
-| TOOL-01 | F6 | planned | Executor dùng chung, allowlist, validation và idempotency |
-| TOOL-02 | F6 | planned | Ghép app/folder/reminder/note tools với cả hai provider |
-| REL-01 | F7 | planned | Onboarding, key protection, accessibility, publish/máy sạch |
-| VOICE-01 | Sau MVP | planned | Push-to-talk, STT/TTS, chỉ báo mic thật và hủy phát |
-| SIGNAL-VOICE-01 | Sau MVP | planned | Phân tích thay đổi giọng theo baseline phiên, căn timestamp và hợp nhất với nội dung; phụ thuộc VOICE-01 |
+| SET-01 | F0 | done | Solution .NET 10, project boundaries, locked restore, scripts |
+| ROUTE-01 | F0 | done | Policy đã test; không đồng nghĩa classifier/provider thật |
+| NOTE-01 | F0 | done | Tạo/xem ghi chú SQLite, reopen giữ nội dung |
+| AVA-00 | F0 | done | Catalog 32 pose và vector sketch/blink/reduced motion trong studio |
+| DOC-01 | F0 | done | CI, setup, tài liệu foundation và workflow Git |
+| DOC-02 | F0 | done | Tổng hợp v3, ma trận yêu cầu, scope và ước lượng thống nhất |
+| WIN-01 | F1 | next | Mascot trong suốt, kéo/nhấp phân biệt, ngoài hình không chặn click |
+| WIN-02 | F1 | next | Tray, hotkey đổi được, panel chỉ lấy focus khi chủ động mở |
+| WIN-03 | F1 | next | Lưu vị trí/kích thước, DPI/đa màn hình và rút màn hình |
+| AVA-02 | F1 | next | Chuẩn hóa 32 pose, easing, ba lớp activity/mood/blink và giảm tick khi ẩn |
+| NOTE-02 | F2 | planned | Notes sửa/tìm/xóa qua UI, version/migration đúng |
+| MEM-01 | F2 | planned | Facts/profile có nguồn/xác nhận; xem/sửa/quên và revision |
+| MEM-03 | F2 | planned | Useful-use priority, decay, ghim/nén/archive/restore; không tự xóa lịch/notes |
+| DATA-02 | F2 | planned | Invalidation dữ liệu dẫn xuất, export/retention và migration fixtures |
+| REM-01 | F3 | planned | UI tạo/list/snooze/dismiss lời nhắc một lần, giờ mơ hồ được làm rõ |
+| REM-02 | F3 | planned | Scheduler không phụ thuộc AI, notification ID, sleep/restart/crash recovery |
+| FOCUS-01 | F3 | planned | Focus lưu mốc kết thúc, pause/stop theo semantics đã chốt và recovery |
+| AI-LOCAL-01 | F4 | planned | Ollama adapter thực: stream, cancel, timeout, health, context budget |
+| INTENT-01 | F4 | planned | Phân loại schema và thiếu tham số; benchmark ngoài mẫu |
+| CHAT-01 | F4 | planned | Hội thoại/history/partial/cancel/error, UI không block |
+| SIGNAL-TEXT-01 | F4 | planned | Raw text/span CAPS/format/quote/phủ định; không coi acronym là nhấn |
+| MEM-04 | F4 | planned | Trích xuất candidate từ hội thoại, validate nguồn/scope và nối use case bộ nhớ |
+| AI-CLOUD-01 | F5 | planned | Gemini stream, key/quota/errors, quyền cloud và health |
+| ROUTE-02 | F5 | planned | Ghép route với capability thực, private projection và fallback được phép |
+| CACHE-01 | F5 | planned | Cache persistence/TTL/context/user/source/invalidation; không replay tool/fresh info |
+| FRESH-01 | F5 | planned | Một nguồn tra cứu hiện thời, metadata thời gian/nguồn và bài test stale data |
+| TOOL-01 | F6 | planned | Executor dùng chung: schema, allowlist, idempotency và unknown sau crash |
+| TOOL-02 | F6 | planned | App/folder/note/reminder/focus tools qua hội thoại cả hai provider |
+| STYLE-01 | F7 | planned | Persona nền + per-user preference + context; scope và conflict rõ |
+| STYLE-02 | F7 | planned | Áp dụng độ dài/xưng hô/emoji/giải thích phù hợp và UI sửa/hoàn tác |
+| FEEDBACK-01 | F7 | planned | Feedback rõ có source/context, thống kê/shadow eval, không lấy im lặng làm like |
+| MEM-02 | F7 | planned | Habit candidate từ sự kiện được phép, giải thích/sửa/tắt; không tự tạo lịch |
+| LEARN-01 | F7 | planned | Baseline và bộ test adaptive memory/style; chứng minh không hồi quy hiếm/correction |
+| REL-01 | F8 | planned | Onboarding, API key protection, dữ liệu, accessibility và cấu hình phát hành |
+| REL-02 | F8 | planned | Hiệu năng/UI dài phiên/máy sạch, publish/upgrade và release notes V1 |
+| VOICE-01 | F9 | planned | Push-to-talk, thiết bị, STT/TTS, transcript sửa được, hủy và speaking thật |
+| VOICE-02 | F9 | planned | Nối text/voice vào cùng coordinator/memory/tool, không double execute |
+| SIGNAL-VOICE-01 | F10 | planned | Baseline phiên, timestamp alignment, nhận tăng/giảm và kiểm soát nhiễu |
+| STYLE-VOICE-01 | F10 | planned | Nhịp/sắc thái phản hồi TTS trong khả năng engine, không hỏi mood liên tục |
+| REL-VOICE-01 | F11 | planned | Regression tiếng Việt/thiết bị, đóng gói V2 và giới hạn rõ |
+| ML-01 | F12 | experimental | Ranking/ML nhỏ vượt heuristic baseline, data đủ và rollback |
+| TRAIN-01 | F12 | experimental | Dataset có quyền, recipe LoRA đúng model, export eval và rollback |
+| SEARCH-02 | F12 | experimental | Embedding/graph chỉ khi tìm kiếm cơ bản không đủ và đo được lợi ích |
+| SCHEDULE-02 | Phase riêng | planned | Lịch lặp, background/wake theo nhu cầu; không thuộc cam kết V1 |
 
-## Task đang bàn giao
+## Đợt hiện tại và tiếp theo
 
-Foundation: codex/mimo-hybrid-foundation. Mục tiêu: repository và app khung đủ để phát triển tiếp; không tải model hoặc tạo API key. Tiếp theo nên tạo `codex/mimo-desktop-avatar` cho F1 sau khi foundation đã tích hợp.
+Đợt hiện tại: codex/mimo-master-plan, chỉ tổng hợp tài liệu. DoD: không bỏ sót yêu cầu, không ghi nhầm chức năng đã có, phase/tổng ngày đúng, các link resolve và kiểm tra repository pass.
+
+Tiếp theo: codex/mimo-desktop-avatar cho F1. Không tự mở rộng sang training hoặc voice trước khi hoàn thành nền desktop.
+
+Bản ghi lịch sử: F7 Release của roadmap v2 chuyển thành F8 Text release; F7 hiện dành cho style/adaptive learning. Voice sau MVP được chia F9–F11, có ước lượng riêng.
