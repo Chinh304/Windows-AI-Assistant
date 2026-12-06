@@ -1,0 +1,6 @@
+{"input":"Nhắc tôi uống nước sau 20 phút","workload":"LocalAction","expected":"LocalService","note":"Thực thi cần scheduler và validation, hiện chưa có."}
+{"input":"Tôi muốn được gọi là Chinh","workload":"PersonalMemory","expected":"LocalService","note":"Cần memory use case ở F2."}
+{"input":"Giúp tôi phân tích thiết kế này","workload":"ComplexReasoning","expectedWhenCloudAllowed":"CloudModel"}
+{"input":"Thời tiết hôm nay?","workload":"FreshInformation","requiresFreshSource":true}
+{"input":"Nhắc tôi chiều mai","workload":"LocalAction","missingRequiredInformation":true,"expected":"NeedsClarification"}
+{"input":"Chào MIMO","workload":"SimpleConversation","expectedWhenLocalAvailable":"LocalModel"}

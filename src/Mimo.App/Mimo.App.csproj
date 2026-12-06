@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\Mimo.Core\Mimo.Core.csproj" />
+    <ProjectReference Include="..\Mimo.Application\Mimo.Application.csproj" />
+    <ProjectReference Include="..\Mimo.Infrastructure\Mimo.Infrastructure.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="../../assets/mimo/expressions.json" Link="assets/mimo/expressions.json" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="../../config/providers.example.json" Link="config/providers.example.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

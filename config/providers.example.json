@@ -1,0 +1,13 @@
+{
+  "local": {
+    "enabled": false,
+    "baseUrl": "http://127.0.0.1:11434",
+    "model": "qwen3.5:2b",
+    "contextTokens": 4096
+  },
+  "cloud": {
+    "enabled": false,
+    "apiKeyEnvironmentVariable": "GEMINI_API_KEY",
+    "model": ""
+  }
+}

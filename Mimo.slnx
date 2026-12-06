@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Mimo.App/Mimo.App.csproj" />
+    <Project Path="src/Mimo.Application/Mimo.Application.csproj" />
+    <Project Path="src/Mimo.Core/Mimo.Core.csproj" />
+    <Project Path="src/Mimo.Infrastructure/Mimo.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Mimo.Application.Tests/Mimo.Application.Tests.csproj" />
+    <Project Path="tests/Mimo.Infrastructure.Tests/Mimo.Infrastructure.Tests.csproj" />
+  </Folder>
+</Solution>
