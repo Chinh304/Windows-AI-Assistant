@@ -22,4 +22,6 @@ Không stage dữ liệu riêng hoặc video Data/. Không tự nâng quyền, �
 
 ## Worktree lịch sử
 
+Kế hoạch tổng và backlog hiện hành ở [roadmap v3](../planning/roadmap.md). F1 tiếp theo dùng codex/mimo-desktop-avatar; không tái dùng các nhánh tài liệu đã merge để viết tính năng mới.
+
 Liên kết feat/windows-app đã được repair về .worktrees/feat-windows-app khi thiết lập foundation. Giữ nguyên branch/starter cũ để tham khảo; không trộn mã WindowsApp cũ vào solution MIMO. git worktree list để xem đường dẫn hiện tại.

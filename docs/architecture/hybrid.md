@@ -1,5 +1,7 @@
 # Kiến trúc MIMO hybrid
 
+Phạm vi và thứ tự triển khai hiện hành lấy từ [kế hoạch tổng v3](../planning/roadmap.md). [Cá tính và tự học](personality-and-learning.md) định nghĩa cách dùng memory, feedback và style; các phần này chưa được triển khai chỉ vì có tài liệu.
+
 ## Thành phần
 
 ```mermaid
