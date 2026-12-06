@@ -67,6 +67,8 @@ Cache theo ngữ cảnh, không chỉ so chuỗi câu hỏi. Điều kiện tố
 
 Không cache kết quả “đã mở ứng dụng”, “đã tạo lịch”, lỗi tool hoặc câu trả lời thời tiết cũ để dùng cho yêu cầu mới. Câu lần đầu nhưng đơn giản có thể ở local; câu lặp nhưng đòi thông tin mới cần refresh.
 
+Yêu cầu bổ sung: thông tin dùng hữu ích nhiều hơn có mức ưu tiên cao hơn; thông tin ít giá trị suy giảm, nén hoặc lưu trữ. Dùng đặc tả [ưu tiên bộ nhớ](../architecture/memory-priority.md) cho MEM-03; đây chưa phải chức năng đã chạy trong foundation.
+
 ## 7. Scheduler và thông báo
 
 Lưu thời gian UTC cùng timezone hiển thị. Khoảng thời gian tương đối được tính tại lúc người dùng yêu cầu. “Chiều mai” phải làm rõ giờ trước tạo lịch.

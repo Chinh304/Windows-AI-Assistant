@@ -16,6 +16,7 @@ Trạng thái: `done` = đã có hành vi kiểm chứng; `next` = đợt tiếp
 | NOTE-02 | F2 | planned | Sửa/tìm/xóa ghi chú có kiểm tra và không mất dữ liệu |
 | MEM-01 | F2 | planned | Memory facts có nguồn, xác nhận và sửa/quên |
 | MEM-02 | F2 | planned | Thống kê thói quen opt-in; chỉ gợi ý, không tự lập lịch |
+| MEM-03 | F2 | planned | Xếp hạng theo sử dụng hữu ích/độ gần đây/phản hồi; ghim, nén, lưu trữ và phục hồi; xem đặc tả memory-priority |
 | REM-01 | F3 | planned | Tạo/xem/snooze/dismiss lời nhắc một lần qua UI |
 | REM-02 | F3 | planned | Scheduler không phụ thuộc AI, notification bền vững và recovery |
 | FOCUS-01 | F3 | planned | Bộ đếm có phục hồi mốc kết thúc |

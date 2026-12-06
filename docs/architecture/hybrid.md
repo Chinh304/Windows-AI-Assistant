@@ -47,6 +47,10 @@ Bổ sung bằng migration có test: Conversations, Messages, MemoryFacts, Habit
 
 Private memory, thói quen suy đoán, ghi chú và cache không dùng chung một trường text vô cấu trúc. Mỗi loại có provenance, ngày cập nhật và cơ chế sửa/quên. Chưa có mã hóa toàn SQLite; API key protection sẽ làm ở F5/F7.
 
+## Ưu tiên và vòng đời bộ nhớ
+
+[Đặc tả ưu tiên bộ nhớ](memory-priority.md): tăng ưu tiên theo mức sử dụng hữu ích, giảm dần các mục ít giá trị; ghim, hoạt động, ít dùng và lưu trữ. Không xóa lịch hẹn/ghi chú bằng điểm hội thoại, không dùng tần suất thay kiểm tra đúng/sai. Chức năng chưa triển khai.
+
 ## Runtime và phát hành
 
 WPF là process UI. Ollama là runtime inference riêng, không train trong UI. Foundation không khởi động Ollama hoặc yêu cầu mạng; config ví dụ chỉ là scaffold.
