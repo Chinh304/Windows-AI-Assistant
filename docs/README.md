@@ -1,0 +1,19 @@
+# Tài liệu MIMO
+
+## Bắt đầu
+
+- [Roadmap hybrid v2](planning/roadmap.md) — mục tiêu, phân công local/API, giai đoạn và nghiệm thu.
+- [Backlog](planning/backlog.md) — trạng thái thực và việc tiếp theo.
+- [Setup](development/setup.md) — build, chạy và vị trí dữ liệu.
+- [Worktree/GitHub](development/worktrees.md) — nhánh, commit, merge và push.
+- [Kiểm thử](development/testing.md) — các kiểm tra đã có và còn cần thêm.
+
+## Kiến trúc và thiết kế
+
+- [Hybrid](architecture/hybrid.md)
+- [Quyết định 0001](decisions/0001-hybrid-local-api.md)
+- [Đặc tả ứng dụng](windows-app-spec.md)
+- [Concept MIMO](mimo-expressions-v1/index.html)
+- [Model và fine-tune](mimo-ai-model-guide.md)
+
+Kế hoạch v1 trong archive chỉ là lịch sử. Không lấy trạng thái hiện tại từ tài liệu cũ.

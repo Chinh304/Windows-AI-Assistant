@@ -1,12 +1,23 @@
-# Windows App - Đặc tả & Kiến trúc (Draft)
+# MIMO — Đặc tả nền tảng
 
-> File này nằm trên nhánh khởi tạo để ghi nhận yêu cầu trước khi scaffold code trên worktree `feat/windows-app`.
+Ngày: 06/12/2026. MIMO là trợ lý Windows có khuôn mặt viền kem/mắt vàng, hội thoại tiếng Việt và công cụ cá nhân.
 
-## 1. Mục tiêu ứng dụng
-- **Tên ứng dụng:** *(Chờ xác nhận)*
-- **Công nghệ:** *(Ví dụ: C# WPF .NET 10 / WinForms / Python)*
-- **Chức năng cốt lõi:** *(Chờ mô tả)*
+## Quyết định triển khai
 
-## 2. Quyết định kỹ thuật
-- SDK sẵn có trên máy: `.NET SDK 10.0.302` (hỗ trợ WPF, WinForms, xUnit), `Python 3.12.10`.
-- Quy chuẩn giao diện & kiểm thử sẽ được cập nhật sau khi chốt phạm vi MVP.
+C# WPF, .NET 10, MVVM; SQLite local; Ollama và Gemini là adapter bổ sung qua hợp đồng chung. Cloud không được bật mặc định. Xem [kiến trúc hybrid](architecture/hybrid.md).
+
+## Hiện đã có trong foundation
+
+- Solution 4 project ứng dụng và 2 project test.
+- Avatar vector phác thảo, chọn 32 pose theo catalog, nháy mắt và giảm chuyển động.
+- UI thử chính sách định tuyến với loại yêu cầu do người dùng chọn, provider availability mô phỏng.
+- Tạo/xem ghi chú SQLite, giữ dữ liệu khi mở lại.
+- Cấu hình mẫu, CI, script verify/run/publish và quy trình worktree.
+
+## Chưa triển khai
+
+Chat/model thật, phân loại ngôn ngữ tự nhiên, API key storage, hồ sơ/thói quen, cache persistence, tool launcher, scheduler/báo thức, mascot nổi, tray, hotkey, voice và installer. UI foundation là cửa sổ studio, không phải bản MVP dùng hằng ngày.
+
+## Phạm vi và tiêu chí
+
+Xem [roadmap](planning/roadmap.md) và [backlog](planning/backlog.md). Giữ ảnh concept làm tham khảo; vector hiện tại chưa có độ hoàn thiện như hình AI.

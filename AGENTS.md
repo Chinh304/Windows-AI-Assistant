@@ -1,23 +1,32 @@
-# Workspace Collaboration Guide (`AGENTS.md`)
+# Workspace Collaboration Guide — MIMO
 
-Tài liệu này định nghĩa quy ước làm việc giữa bạn và AI agent trong dự án **Windows** để phối hợp nhanh, sạch và ít xung đột nhất.
+## Workspace và Git
 
-## 1. Cấu trúc thư mục
-- `main` (`d:\CODE\WORK\Windows`): Nhánh ổn định, chỉ chứa code đã kiểm tra/build pass.
-- `.worktrees/` (bị gitignore trên `main`): Chứa các `git worktree` tách biệt cho từng tính năng hoặc ứng dụng đang phát triển.
-- `src/`: Mã nguồn ứng dụng.
-- `tests/`: Unit test / integration test.
-- `docs/`: Tài liệu thiết kế, spec và ghi chú kỹ thuật.
+- Repository chính: `D:\CODE\WORK\Windows\Assistant`; nhánh `main` chỉ nhận code đã build/test pass.
+- Không phát triển tính năng trực tiếp trên main. Mỗi đợt dùng worktree trong `.worktrees/<ten-task>`, nhánh mặc định `codex/<ten-task>`.
+- Nêu mục tiêu và Definition of Done của đợt trong `docs/planning/backlog.md`.
+- Commit gọn trong nhánh feature; chạy `scripts/verify.ps1` trước merge. Merge `--no-ff` hoặc squash theo yêu cầu; chỉ bỏ worktree khi sạch, đã tích hợp và không cần tiếp tục.
+- Không reset, force-push hoặc xóa worktree/nhánh có thay đổi chưa xử lý. Kiểm tra đường dẫn tuyệt đối trước thao tác di chuyển/xóa đệ quy.
 
-## 2. Quy trình Git Worktree
-- **Không code trực tiếp tính năng mới trên `main`**.
-- Mỗi task/tính năng lớn làm trên 1 worktree riêng trong `.worktrees/<ten-nhanh>` (ví dụ `.worktrees/feat-windows-app` ứng với nhánh `feat/windows-app`).
-- Khi hoàn thành và test pass trên worktree:
-  1. Commit sạch trên nhánh feature.
-  2. Merge vào `main` (`git merge --no-ff` hoặc squash tùy yêu cầu).
-  3. Xóa worktree cũ nếu không dùng nữa (`git worktree remove .worktrees/<ten-nhanh>`).
+## Cấu trúc và nguồn sự thật
 
-## 3. Quy ước khi phối hợp với Agent
-- **Nêu rõ mục tiêu & tiêu chí xong (Definition of Done)** cho từng task trong worktree.
-- **Verify trước khi merge**: Mọi thay đổi code đều phải build và chạy test thành công trước khi đưa về `main`.
-- **Giữ thay đổi gọn theo phạm vi**: Mỗi nhánh/worktree tập trung 1 mục tiêu rõ ràng.
+- `src/Mimo.App`: WPF/MVVM; `Mimo.Core`: dữ liệu; `Mimo.Application`: use case, policy; `Mimo.Infrastructure`: I/O và adapter.
+- Core/Application không tham chiếu WPF. Adapter AI không trực tiếp chạy tool.
+- `docs/planning/roadmap.md`: kế hoạch hiện hành; `backlog.md`: trạng thái từng đợt.
+- `assets/mimo/expressions.json`: danh mục runtime, đồng bộ với `docs/mimo-expressions-v1/expressions.json`.
+- Dữ liệu chạy mặc định ở `%LOCALAPPDATA%\MimoAssistant`; dùng `MIMO_DATA_DIR` để tách phiên thử.
+
+## Quy tắc hybrid
+
+- Tách dịch vụ local, model local và API. Nhắc việc/ghi chú phải dùng được không có model.
+- Không dùng cache cho kết quả tác vụ hoặc thông tin hiện thời. Kiểm tra user, phiên bản ngữ cảnh, hạn và trạng thái duyệt khi dùng cache.
+- Chuyển cloud phải có cấu hình cho phép; không âm thầm đưa dữ liệu riêng tư ra ngoài. Model tự khai mức tự tin không đủ để cấp quyền.
+- Tool call phải hoàn chỉnh, validate và chống lặp theo ID trước khi thực thi. Biểu cảm thành công/lỗi lấy từ kết quả thật.
+- Ghi rõ phần đang mô phỏng hoặc chưa triển khai; không làm UI báo model/tác vụ đã chạy khi chưa có.
+
+## Kiểm tra và dữ liệu
+
+- `scripts/verify.ps1`: restore locked, Release build, test; kiểm tra UI nếu thay giao diện.
+- Tests tập trung routing, cache, quyền, persistence, thời gian/recovery và parser; không thêm test lặp implementation.
+- Không commit API key, .env thật, SQLite người dùng, log, model weights, video Data/ hoặc output build.
+- Chỉ stage file thuộc task; giữ tài liệu nguồn và các thay đổi của người dùng.

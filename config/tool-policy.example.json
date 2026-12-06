@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "allowArbitraryShell": false,
+  "allowedTargets": [],
+  "maxToolRoundsPerTurn": 4,
+  "note": "Contract example only; tool executor is not implemented in foundation."
+}
