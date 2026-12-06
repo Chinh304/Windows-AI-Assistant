@@ -6,6 +6,7 @@
     <Project Path="src/Mimo.Infrastructure/Mimo.Infrastructure.csproj" />
   </Folder>
   <Folder Name="/tests/">
+    <Project Path="tests/Mimo.App.Tests/Mimo.App.Tests.csproj" />
     <Project Path="tests/Mimo.Application.Tests/Mimo.Application.Tests.csproj" />
     <Project Path="tests/Mimo.Infrastructure.Tests/Mimo.Infrastructure.Tests.csproj" />
   </Folder>

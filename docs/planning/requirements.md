@@ -1,11 +1,11 @@
 # Ma trận yêu cầu MIMO
-Ngày: 06/12/2026. Tất cả yêu cầu được quy về kế hoạch tổng v3; trạng thái below là của app, không phải mức độ viết tài liệu.
+Ngày cập nhật: 07/12/2026. Tất cả yêu cầu được quy về kế hoạch tổng v3; trạng thái là của app, không phải mức độ viết tài liệu.
 
 | ID | Yêu cầu đã trao đổi | Trạng thái thực | Đợt / công việc | Nghiệm thu chính |
 |---|---|---|---|---|
-| R01 | Thiết kế MIMO viền kem, mặt đen, mắt vàng | Concept đã chọn; vector còn sketch | F1 AVA-02 | Giữ nhận diện ở kích thước nhỏ |
-| R02 | Nhiều biểu cảm và chuyển động khuôn mặt | 32 pose có catalog/preview; chưa chuẩn rig | F1 AVA-02 | Đủ key, easing/blink không giật |
-| R03 | Mascot sống trên Windows | Chưa có overlay/tray/hotkey | F1 WIN-01/02/03 | Gọi/ẩn/kéo/DPI/đa màn hình đúng |
+| R01 | Thiết kế MIMO viền kem, mặt đen, mắt vàng | Đã có renderer vector F1, chưa thay thế concept PNG về độ chi tiết | F1 AVA-02 | Giữ nhận diện ở kích thước nhỏ |
+| R02 | Nhiều biểu cảm và chuyển động khuôn mặt | 32 pose riêng, easing/blink/reduced motion, render tests | F1 AVA-02 | Đủ key, easing/blink không giật |
+| R03 | Mascot sống trên Windows | Overlay/tray/hotkey/persistence đã có; policy multi-DPI và native tests; matrix phần cứng còn ở F8 | F1 WIN-01/02/03 | Gọi/ẩn/kéo/DPI/đa màn hình đúng |
 | R04 | Trò chuyện tiếng Việt bằng văn bản | Chưa có chat thật | F4 CHAT-01 | Stream/dừng/history/error hoạt động |
 | R05 | Kết hợp AI local và API | Có policy/interface; adapter chưa có | F4/F5 AI-LOCAL-01/AI-CLOUD-01/ROUTE-02 | Route theo task/rights/health/freshness |
 | R06 | Câu quen trả lời nhanh, câu khó dùng API | Cache policy đã có; retrieval/model chưa có | F5 CACHE-01/FRESH-01 | Cache đúng user/context/TTL; câu mới đơn giản không bắt buộc API |

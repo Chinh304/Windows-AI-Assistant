@@ -12,10 +12,10 @@ Các ID cũ được giữ; một số đợt đã đổi theo phạm vi v3.
 | AVA-00 | F0 | done | Catalog 32 pose và vector sketch/blink/reduced motion trong studio |
 | DOC-01 | F0 | done | CI, setup, tài liệu foundation và workflow Git |
 | DOC-02 | F0 | done | Tổng hợp v3, ma trận yêu cầu, scope và ước lượng thống nhất |
-| WIN-01 | F1 | next | Mascot trong suốt, kéo/nhấp phân biệt, ngoài hình không chặn click |
-| WIN-02 | F1 | next | Tray, hotkey đổi được, panel chỉ lấy focus khi chủ động mở |
-| WIN-03 | F1 | next | Lưu vị trí/kích thước, DPI/đa màn hình và rút màn hình |
-| AVA-02 | F1 | next | Chuẩn hóa 32 pose, easing, ba lớp activity/mood/blink và giảm tick khi ẩn |
+| WIN-01 | F1 | done | Mascot trong suốt, kéo/nhấp phân biệt, region ngoài hình không chặn click; kiểm chứng native và giới hạn thiết bị ở biên bản F1 |
+| WIN-02 | F1 | done | Tray, hotkey đổi được/giữ cũ khi trùng, panel mở chủ động, IPC chạy lại; no-activate flags có test |
+| WIN-03 | F1 | done | Lưu vị trí/kích thước; policy DPI/đa màn hình/rút màn hình có test, native resize theo DPI máy hiện tại; chờ matrix phần cứng ở F8 |
+| AVA-02 | F1 | done | 32 pose render riêng, easing, activity/mood/blink, ngừng animation khi ẩn/thu nhỏ; giảm chuyển động |
 | NOTE-02 | F2 | planned | Notes sửa/tìm/xóa qua UI, version/migration đúng |
 | MEM-01 | F2 | planned | Facts/profile có nguồn/xác nhận; xem/sửa/quên và revision |
 | MEM-03 | F2 | planned | Useful-use priority, decay, ghim/nén/archive/restore; không tự xóa lịch/notes |
@@ -53,8 +53,8 @@ Các ID cũ được giữ; một số đợt đã đổi theo phạm vi v3.
 
 ## Đợt hiện tại và tiếp theo
 
-Đợt hiện tại: codex/mimo-master-plan, chỉ tổng hợp tài liệu. DoD: không bỏ sót yêu cầu, không ghi nhầm chức năng đã có, phase/tổng ngày đúng, các link resolve và kiểm tra repository pass.
+Đợt đã triển khai: codex/mimo-desktop-avatar cho F1. DoD: mascot, kéo/nhấp, region, tray/hotkey, persistence, policy DPI và 32 pose có code/kiểm chứng; verify pass, publish chạy được, tài liệu phản ánh đúng giới hạn. Xem [biên bản desktop/avatar](../development/desktop-avatar.md). Kiểm tra đa màn hình vật lý/phiên dài/máy sạch vẫn thuộc gate release F8.
 
-Tiếp theo: codex/mimo-desktop-avatar cho F1. Không tự mở rộng sang training hoặc voice trước khi hoàn thành nền desktop.
+Tiếp theo: F2, nhánh mới codex/mimo-notes-memory — hoàn thiện notes CRUD/search, hồ sơ/facts có nguồn và xem/sửa/quên. Không tự mở rộng sang training hoặc voice.
 
 Bản ghi lịch sử: F7 Release của roadmap v2 chuyển thành F8 Text release; F7 hiện dành cho style/adaptive learning. Voice sau MVP được chia F9–F11, có ước lượng riêng.
