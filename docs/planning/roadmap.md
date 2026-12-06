@@ -29,7 +29,7 @@ MIMO giữ cá tính nền thân thiện, rõ ràng, ấm áp và dí dỏm vừ
 | UI chạy được | Mascot nổi, tray/hotkey, lưu cấu hình, 32 pose riêng, blink/easing và giảm chuyển động; bảng điều khiển WPF | Bảng còn là bản phát triển, chưa có chat thật |
 | Điều phối | HybridRouter và tests về cache/quyền/provider availability | Loại yêu cầu và availability còn do demo cung cấp; chưa có classifier/model |
 | Ghi chú | Tạo/xem SQLite, dữ liệu còn khi mở lại | Chưa sửa/xóa/tìm kiếm hoặc đồng bộ |
-| Chất lượng nền | 59 tests: policy/persistence, render, native region/resize/hotkey và IPC; build/publish local | Mixed-DPI/hot-plug vật lý, máy sạch, phiên dài và các tính năng chưa viết chưa được nghiệm thu |
+| Chất lượng nền | 60 tests: policy/persistence, render, native region/resize/hotkey và IPC; build/publish local | Mixed-DPI/hot-plug vật lý, máy sạch, phiên dài và các tính năng chưa viết chưa được nghiệm thu |
 | AI/voice/tự học | Interface và đặc tả | Chưa có chat thật, model adapter, bộ nhớ thích nghi, scheduler hay voice |
 
 Tài liệu hiện có không đồng nghĩa tính năng đã chạy. Ghi chú, policy routing và desktop/avatar F1 có triển khai tương ứng; AI/voice/tự học vẫn là các đợt sau.
