@@ -23,12 +23,14 @@ Trạng thái: `done` = đã có hành vi kiểm chứng; `next` = đợt tiếp
 | AI-LOCAL-01 | F4 | planned | Ollama adapter thực, streaming/cancel/timeout/context |
 | INTENT-01 | F4 | planned | Classifier có schema; thiếu dữ liệu hỏi lại; benchmark và fallback |
 | CHAT-01 | F4 | planned | Hội thoại nhiều lượt, lưu partial/cancel/error |
+| SIGNAL-TEXT-01 | F4 | planned | Giữ và diễn giải span nhấn mạnh, CAPS, định dạng, quote, phủ định; xem conversation-signals |
 | AI-CLOUD-01 | F5 | planned | Gemini adapter thực, quota/key errors, cloud policy và privacy |
 | CACHE-01 | F5 | planned | Cache persistence, expiry, invalidation và provenance |
 | TOOL-01 | F6 | planned | Executor dùng chung, allowlist, validation và idempotency |
 | TOOL-02 | F6 | planned | Ghép app/folder/reminder/note tools với cả hai provider |
 | REL-01 | F7 | planned | Onboarding, key protection, accessibility, publish/máy sạch |
 | VOICE-01 | Sau MVP | planned | Push-to-talk, STT/TTS, chỉ báo mic thật và hủy phát |
+| SIGNAL-VOICE-01 | Sau MVP | planned | Phân tích thay đổi giọng theo baseline phiên, căn timestamp và hợp nhất với nội dung; phụ thuộc VOICE-01 |
 
 ## Task đang bàn giao
 
