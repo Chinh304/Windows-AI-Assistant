@@ -11,7 +11,7 @@ Chạy scripts/verify.ps1: restore --locked-mode, build Release (warnings thành
 - Desktop: hình học đa màn hình/DPI và phục hồi vị trí; parser hotkey; lưu/chuẩn hóa/sao lưu cấu hình hỏng.
 - WPF/native: 32 pose render khác nhau ở ba tổ hợp size/DPI; region góc click-through, resize, no-activate flags; giữ hotkey cũ khi trùng, giải phóng sau dispose; named-pipe activation nhiều lần.
 
-Tổng sau F1: 59 tests (Application 38, Infrastructure 15, App 6). [Biên bản F1](desktop-avatar.md) tách kết quả tự động/UI và các matrix phần cứng còn cần kiểm tra trước release.
+Tổng sau F1: 60 tests (Application 38, Infrastructure 15, App 7). [Biên bản F1](desktop-avatar.md) tách kết quả tự động/UI và các matrix phần cứng còn cần kiểm tra trước release.
 
 ## Kiểm tra UI foundation
 

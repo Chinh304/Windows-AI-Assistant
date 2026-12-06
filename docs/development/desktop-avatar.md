@@ -34,11 +34,11 @@ Khi nhận DPI/display/work-area change, coordinator gộp sự kiện 250 ms, t
 
 Activity thực có ưu tiên cao hơn mood, blink là lớp riêng. Hiện mở panel dùng `Attentive`, ẩn panel về `Idle`; chọn biểu cảm là preview. Pose speaking/success/error trong danh mục có thể thử nhưng chưa chứng minh có TTS/tool chạy. Đợt AI/voice sau phải nối activity vào sự kiện thực, không chọn theo nội dung model tự khai.
 
-IPC dùng named pipe chỉ cho cùng tài khoản Windows và mutex theo profile. Kênh hoạt động ngay cả khi mascot/panel bị ẩn; không phụ thuộc broadcast đến cửa sổ tiện ích. Khi dialog tùy chỉnh đang mở, yêu cầu mở bảng/hotkey đưa dialog lên thay vì ẩn cửa sổ cha đang modal.
+IPC dùng named pipe chỉ cho cùng tài khoản Windows và mutex theo profile. Pipe được tạo đồng bộ trước khi nhận client, giữ cùng instance qua nhiều kết nối và disconnect trước khi báo UI; tránh race lúc thread pool khởi động lạnh hoặc mở liên tiếp. Kênh hoạt động cả khi mascot/panel bị ẩn, không phụ thuộc broadcast đến cửa sổ tiện ích. Khi dialog tùy chỉnh đang mở, yêu cầu mở bảng/hotkey đưa dialog lên thay vì ẩn cửa sổ cha đang modal.
 
 ## Kiểm chứng tại máy phát triển
 
-`scripts/verify.ps1` chạy locked restore, Release build không warning và **59 tests**: Application 38, Infrastructure 15, App 6. `scripts/publish.ps1` tạo bản self-contained win-x64; kiểm tra locked restore lại sau publish để tránh runtime pack làm lệch lockfile.
+`scripts/verify.ps1` chạy locked restore, Release build không warning và **60 tests**: Application 38, Infrastructure 15, App 7. `scripts/publish.ps1` tạo bản self-contained win-x64; kiểm tra locked restore lại sau publish để tránh runtime pack làm lệch lockfile.
 
 | Phần | Bằng chứng |
 |---|---|
@@ -47,7 +47,7 @@ IPC dùng named pipe chỉ cho cùng tài khoản Windows và mutex theo profile
 | Cửa sổ native | Tạo/show/resize mascot 96 và 256 DIP, đo pixel thực; region chứa tâm và loại góc; xác nhận no-activate/taskbar flags |
 | Phím tắt | Parser; đăng ký native bị trùng vẫn giữ tổ hợp cũ; dispose giải phóng đăng ký |
 | Lưu cấu hình | Reopen toàn bộ trường, chuẩn hóa input, sao lưu file hỏng và lỗi đích ghi |
-| IPC | Nhiều lần báo hiệu và mở lại kênh sau dispose; thử UI chạy exe lần hai khôi phục bảng đang ẩn, chỉ một tiến trình |
+| IPC | 25 lượt báo hiệu, mở lại kênh sau dispose, bỏ byte sai và nhận client kế tiếp; UI chạy exe lần hai khôi phục bảng đang ẩn, chỉ một tiến trình |
 | UI thật | Bảng/dialog trên Windows 125%; đổi size 160→168 DIP, reduced motion, hotkey Ctrl+Shift+Z; phím mới ẩn bảng; nạp lại giữ cấu hình; bố cục notes; hotkey khi dialog mở giữ dialog; bản portable mở và thoát qua nút Thoát MIMO, tiến trình dừng |
 
 Giới hạn: máy hiện tại chỉ có một màn hình để kiểm tra trực tiếp. Hot-plug/mixed-DPI trên nhiều màn hình vật lý, kéo chuột thực ngoài biên, click xuyên xuống ứng dụng bên dưới, thao tác menu tray, phiên dài và máy sạch vẫn cần kiểm chứng bổ sung trước release F8. Test native về region/placement không thay thế các tình huống thiết bị này. Bản đóng gói là thư mục portable, chưa có installer, update hay code signing.
